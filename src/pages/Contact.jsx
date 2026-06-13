@@ -52,8 +52,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="text-white font-bold text-xl mb-2">Email</h4>
-                  <a href="mailto:sushildoriya99@gmail.com" className="text-blue-400 hover:text-blue-300 text-lg transition-colors">
-                    sushildoriya99@gmail.com
+                  <a href="mailto:Shanti.synthetics99@gmail.com" className="text-blue-400 hover:text-blue-300 text-lg transition-colors">
+                    Shanti.synthetics99@gmail.com
                   </a>
                 </div>
               </div>
