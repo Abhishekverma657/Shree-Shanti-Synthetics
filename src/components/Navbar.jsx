@@ -47,7 +47,7 @@ const Navbar = () => {
               <Link
                 key={link.name}
                 to={link.href}
-                className={`relative px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
+                className={`relative px-4 py-2 rounded-lg text-sm font-bold transition-all duration-200 tracking-wide ${
                   location.pathname === link.href
                     ? 'text-blue-400 bg-blue-500/10'
                     : 'text-gray-400 hover:text-white hover:bg-white/5'
@@ -90,7 +90,7 @@ const Navbar = () => {
                 key={link.name}
                 to={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`block px-4 py-3 rounded-xl text-sm font-medium transition-all ${
+                className={`block px-4 py-3 rounded-xl text-sm font-bold tracking-wide transition-all ${
                   location.pathname === link.href
                     ? 'text-blue-400 bg-blue-500/10'
                     : 'text-gray-400 hover:text-white hover:bg-white/5'

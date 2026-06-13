@@ -133,7 +133,7 @@ const Home = () => {
     <div className="min-h-screen" style={{ background: '#030712', fontFamily: "'Inter', sans-serif" }}>
 
       {/* ── HERO SLIDER ──────────────────────────────────────────────── */}
-      <section className="relative w-full h-[100vh] min-h-[700px] mt-0">
+      <section className="relative w-full h-[85vh] min-h-[600px] mt-0">
         <Swiper
           modules={[Autoplay, EffectFade, Navigation, Pagination]}
           effect="fade"
@@ -157,12 +157,12 @@ const Home = () => {
                   background: 'linear-gradient(to right, rgba(3,7,18,0.92) 0%, rgba(3,7,18,0.7) 50%, rgba(3,7,18,0.2) 100%)'
                 }} />
                 <div className="absolute inset-0" style={{
-                  background: 'linear-gradient(to top, rgba(3,7,18,0.9) 0%, transparent 60%)'
+                  background: 'linear-gradient(to top, rgba(3,7,18,1) 0%, transparent 60%)'
                 }} />
 
                 {/* Content — left-aligned */}
                 <div className="relative h-full flex items-center w-full">
-                  <div className="w-full max-w-7xl mx-auto px-6 lg:px-8 pb-20 pt-10">
+                  <div className="w-full max-w-7xl mx-auto px-6 lg:px-8 pb-10 pt-28 md:pt-16">
                     <motion.div
                       key={index}
                       initial={{ opacity: 0, x: -40 }}
@@ -171,31 +171,31 @@ const Home = () => {
                       className="max-w-3xl text-left"
                     >
                       {/* Eyebrow label */}
-                      <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-6"
+                      <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-4 md:mb-6"
                         style={{ background: 'rgba(59,130,246,0.15)', border: '1px solid rgba(59,130,246,0.3)' }}>
                         <span className="w-2 h-2 rounded-full bg-blue-400 animate-pulse" />
                         <span className="text-blue-400 text-xs font-semibold tracking-widest uppercase">{slide.eyebrow}</span>
                       </div>
 
                       <h1 style={{ fontFamily: "'Playfair Display', serif" }}
-                        className="text-5xl md:text-7xl font-bold text-white leading-tight mb-5">
+                        className="text-4xl md:text-7xl font-bold text-white leading-tight mb-4 md:mb-5">
                         {slide.title}<br />
                         <span className="text-gradient">{slide.titleAccent}</span>
                       </h1>
 
-                      <p className="text-gray-300 text-lg md:text-xl leading-relaxed mb-10 max-w-xl">
+                      <p className="text-gray-300 text-base md:text-xl leading-relaxed mb-8 max-w-xl">
                         {slide.subtitle}
                       </p>
 
-                      <div className="flex flex-wrap gap-4">
+                      <div className="flex flex-col sm:flex-row flex-wrap gap-4">
                         <Link to="/products"
-                          className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-semibold text-white transition-all hover:scale-105"
+                          className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm font-semibold text-white transition-all hover:scale-105"
                           style={{ background: '#2563eb', boxShadow: '0 0 30px rgba(37,99,235,0.4)' }}
                         >
                           View Products <ChevronRight size={18} />
                         </Link>
                         <Link to="/contact"
-                          className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-sm font-semibold text-white transition-all hover:bg-white/10"
+                          className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm font-semibold text-white transition-all hover:bg-white/10"
                           style={{ border: '1px solid rgba(255,255,255,0.2)', background: 'rgba(255,255,255,0.05)', backdropFilter: 'blur(8px)' }}
                         >
                           Contact Us <ArrowRight size={18} />
@@ -208,15 +208,15 @@ const Home = () => {
             </SwiperSlide>
           ))}
         </Swiper>
+      </section>
 
-        {/* Stats bar at bottom */}
-        <div className="absolute bottom-0 left-0 right-0 z-10" style={{ background: 'linear-gradient(to top, rgba(3,7,18,1) 0%, rgba(3,7,18,0.6) 100%)', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
-          <div className="max-w-7xl mx-auto px-6 py-6 pb-8 md:pb-10">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-0 md:divide-x divide-white/10">
-              {stats.map((stat, i) => (
-                <Counter key={i} to={stat.value} suffix={stat.suffix} label={stat.label} />
-              ))}
-            </div>
+      {/* ── STATS SECTION ─────────────────────────────────────────────── */}
+      <section className="relative z-20 py-10 md:py-14" style={{ background: '#030712', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-0 md:divide-x divide-white/10">
+            {stats.map((stat, i) => (
+              <Counter key={i} to={stat.value} suffix={stat.suffix} label={stat.label} />
+            ))}
           </div>
         </div>
       </section>
