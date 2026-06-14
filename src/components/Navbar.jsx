@@ -17,7 +17,6 @@ const Navbar = () => {
     { name: 'Home', href: '/' },
     { name: 'About Us', href: '/about' },
     { name: 'Products', href: '/products' },
-    { name: 'Contact Us', href: '/contact' },
   ];
 
   return (
@@ -67,7 +66,7 @@ const Navbar = () => {
               to="/contact"
               className="px-5 py-2.5 text-sm font-semibold bg-blue-600 hover:bg-blue-500 text-white rounded-xl transition-all shadow-lg shadow-blue-500/20 hover:shadow-blue-500/40 hover:scale-105"
             >
-              Get a Quote
+              Contact Us
             </Link>
           </div>
 
@@ -104,7 +103,7 @@ const Navbar = () => {
               onClick={() => setMobileMenuOpen(false)}
               className="block text-center px-4 py-3 mt-2 rounded-xl text-sm font-semibold bg-blue-600 text-white hover:bg-blue-500 transition-all"
             >
-              Get a Quote
+              Contact Us
             </Link>
           </div>
         </div>

@@ -70,13 +70,10 @@ const Footer = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4 pt-8"
+        <div className="flex justify-center pt-8"
           style={{ borderTop: '1px solid rgba(255,255,255,0.05)' }}>
-          <p className="text-gray-600 text-xs">
-            &copy; {new Date().getFullYear()} Shree Shanti Synthetics. All rights reserved.
-          </p>
-          <p className="text-gray-700 text-xs">
-            Made with ♥ in Bhilwara, Rajasthan
+          <p className="text-gray-600 text-xs text-center">
+            &copy; {new Date().getFullYear()} All rights reserved. Managed by AS Infotech
           </p>
         </div>
       </div>
